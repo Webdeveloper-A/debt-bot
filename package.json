@@ -1,0 +1,18 @@
+{
+  "name": "debt-bot",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "description": "",
+  "dependencies": {
+    "dotenv": "^16.x.x",
+    "pg": "^8.x.x",
+    "telegraf": "^4.x.x"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
